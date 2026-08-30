@@ -15,7 +15,7 @@
 **<h3 align="left">Connect with me:</h3>** 
 <p align="left"><a href="https://www.linkedin.com/in/https://www.linkedin.com/in/sheedo/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.facebook.com/https://www.facebook.com/Sheedo.M/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.tiktok.com/@https://www.tiktok.com/@shady.faragallah" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" height="28" style="margin-right: 4px"></a></p>
 
- **<h3 align="left">AI & Coding Instructor | 700+ Hrs Experience | Founder of Code++ Course | Entry DevOps Engineer "Just For Now" 😙</h3>**
+ **<h3 align="left">AI Solutions Engineer & Coding Instructor | Building End-to-End Software Solutions | Delivering Project-Based Learning Experiences to hundreds of students
 
 **<h3 align="left">Rapid Fire</h3>**
 
