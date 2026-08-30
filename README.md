@@ -19,8 +19,6 @@
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently working on: **💻 Mentoring students and developing coding & AI learning projects**
-- 🌱 I'm currently learning: **📚 Exploring advanced AI applications and DevOps workflows**
 - 💬 Ask me about: **💡 Coding instruction, AI integration, Python, Git, personal branding, and productivity**
 - ⚡ Fun fact: ** 👀 I always wanted to be an instructor, got into CS, didn't like it at the beginning, ended up being an instructor in it😅😅⚡⚡**
 
