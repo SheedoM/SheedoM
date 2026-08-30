@@ -17,10 +17,6 @@
 
  **<h3 align="left">AI Solutions Engineer & Coding Instructor | Building End-to-End Software Solutions | Delivering Project-Based Learning Experiences to hundreds of students
 
-**<h3 align="left">Rapid Fire</h3>**
-
-- 💬 Ask me about: **💡 Coding instruction, AI integration, Python, Git, personal branding, and productivity**
-- ⚡ Fun fact: ** 👀 I always wanted to be an instructor, got into CS, didn't like it at the beginning, ended up being an instructor in it😅😅⚡⚡**
 
  **<h3 align="left">Skills</h3>**
 
